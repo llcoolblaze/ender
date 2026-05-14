@@ -1,0 +1,13 @@
+{
+  "name": "ender",
+  "version": "0.1.0",
+  "description": "Build software with a jeesh of AI agents. A Commander plans, Toon Leaders execute one engagement at a time in clean context, Mazer reviews adversarially, Petra runs the live-fire sim. Long-running autonomous missions with victory conditions defined before any code.",
+  "keywords": [
+    "multi-agent",
+    "autonomous",
+    "orchestration",
+    "ender",
+    "long-running",
+    "validation"
+  ]
+}
